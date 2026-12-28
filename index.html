@@ -1,0 +1,412 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Álbuns do Bebê • 20 modelos para imprimir</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>:root{
+  --rose:#e8607a; --rose-dark:#d14565; --rose-soft:#ffe6ec;
+  --sky:#7cc4d8; --sky-soft:#e3f4f9;
+  --peach:#ffb98f; --cream:#fff8f3; --cream-2:#fff0e8;
+  --ink:#3b2a33; --muted:#6e5b64; --gold:#ffd24d;
+  --radius:20px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:var(--cream);color:var(--ink);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+.container{width:100%;background:#fff}
+
+/* barra de urgência */
+.topbar{background:linear-gradient(90deg,#3b2a33,#5a3346,#3b2a33);background-size:200% 100%;animation:barMove 6s linear infinite;color:#fff;padding:11px 16px;text-align:center;font-weight:600;font-size:14px;position:sticky;top:0;z-index:50;box-shadow:0 2px 12px rgba(0,0,0,.15)}
+.topbar b{color:var(--gold)}
+@keyframes barMove{0%{background-position:0 0}100%{background-position:200% 0}}
+/* o que você vai receber */
+.recv{width:100%;max-width:820px}
+.recv h2{margin-bottom:10px}
+.recv .sub{text-align:center;color:var(--muted);font-size:16px;line-height:1.6;max-width:560px;margin:0 auto 28px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:24px}
+.stat{background:#fff;border-radius:18px;padding:20px 10px;text-align:center;box-shadow:0 10px 28px rgba(232,96,122,.14);border:1px solid var(--rose-soft);transition:transform .3s}
+.stat:hover{transform:translateY(-5px)}
+.stat b{display:block;font-family:'Fredoka',sans-serif;font-size:clamp(28px,5vw,42px);color:var(--rose-dark);line-height:1}
+.stat span{display:block;margin-top:6px;font-size:13px;font-weight:600;color:var(--muted)}
+.rlist{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.ritem{display:flex;gap:14px;align-items:flex-start;background:#fff;border-radius:16px;padding:18px;box-shadow:0 8px 22px rgba(59,42,51,.07);border:1px solid #f6e6ea;transition:transform .3s,box-shadow .3s}
+.ritem:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(59,42,51,.12)}
+.ritem .ico{flex-shrink:0;width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,var(--rose-soft),var(--sky-soft));display:flex;align-items:center;justify-content:center;font-size:22px}
+.ritem h4{font-size:15px;font-weight:700;margin-bottom:3px}
+.ritem p{font-size:14px;color:var(--muted);line-height:1.5}
+@media (max-width:640px){.rlist{grid-template-columns:1fr}.stats{gap:8px}.stat{padding:16px 6px}}
+
+/* bônus */
+.bonus{width:100%;max-width:880px;display:flex;flex-direction:column;align-items:center;gap:26px}
+.bonus h2{font-size:clamp(24px,3.6vw,38px);font-weight:700}
+.bonus h2 span{color:var(--rose)}
+.bonus .sub{text-align:center;color:var(--muted);font-size:16px;line-height:1.6;max-width:560px}
+.bgrid{display:grid;grid-template-columns:1fr 1fr;gap:20px;width:100%}
+.bcard{position:relative;background:#fff;border-radius:22px;overflow:hidden;border:1px solid #f6e6ea;box-shadow:0 14px 34px rgba(59,42,51,.1);transition:transform .35s ease,box-shadow .35s ease;display:flex;flex-direction:column}
+.bcard:hover{transform:translateY(-6px);box-shadow:0 22px 46px rgba(59,42,51,.18)}
+.bmock{background:linear-gradient(160deg,var(--rose-soft),var(--sky-soft));padding:18px 18px 8px}
+.bmock svg{display:block;width:100%;height:auto;transition:transform .5s ease}
+.bcard:hover .bmock svg{transform:scale(1.04) rotate(-1deg)}
+.btag{position:absolute;top:14px;left:14px;background:var(--rose);color:#fff;font-weight:800;font-size:12px;letter-spacing:.6px;padding:6px 12px;border-radius:999px;box-shadow:0 4px 12px rgba(232,96,122,.4);z-index:2}
+.bfree{position:absolute;top:14px;right:14px;background:#3aa5c0;color:#fff;font-weight:800;font-size:12px;letter-spacing:.6px;padding:6px 12px;border-radius:999px;z-index:2;animation:pulse 2.4s ease-in-out infinite}
+.bbody{padding:18px 20px 22px}
+.bbody h3{font-size:20px;font-weight:600;text-align:left;margin-bottom:6px}
+.bbody p{font-size:14.5px;color:var(--muted);line-height:1.55}
+@media (max-width:640px){.bgrid{grid-template-columns:1fr}}
+
+/* oferta */
+.offer-wrap{width:100%;display:flex;justify-content:center;perspective:1000px}
+.offer{position:relative;width:100%;max-width:520px;background:#fff;border-radius:28px;padding:0 0 32px;text-align:center;overflow:hidden;border:3px solid var(--rose);box-shadow:0 30px 70px rgba(232,96,122,.28)}
+.offer::before{content:"";position:absolute;inset:-3px;border-radius:30px;background:conic-gradient(from 0deg,transparent,rgba(255,210,77,.7),transparent 40%);animation:spin 5s linear infinite;z-index:0;opacity:.6}
+.offer>*{position:relative;z-index:1}
+.offer::after{content:"";position:absolute;inset:3px;border-radius:25px;background:#fff;z-index:0}
+@keyframes spin{to{transform:rotate(360deg)}}
+.offer-img{width:100%;height:auto;border-radius:0}
+.ribbon{position:absolute!important;top:16px;left:-44px;transform:rotate(-35deg);background:var(--rose);color:#fff;font-weight:700;font-size:12px;letter-spacing:.6px;padding:6px 52px;z-index:3!important;box-shadow:0 4px 10px rgba(0,0,0,.2)}
+.offer-body{padding:24px 28px 0}
+.offer h3{font-size:28px;margin-bottom:6px}
+.pay{font-size:14px;color:var(--muted);margin-bottom:4px}
+.old{font-size:20px;text-decoration:line-through;color:#a08e97;margin-bottom:2px}
+.price{font-family:'Fredoka',sans-serif;font-size:60px;font-weight:700;color:var(--rose-dark);line-height:1;margin-bottom:18px}
+
+/* duas ofertas */
+.offers{width:100%;display:flex;flex-wrap:wrap;gap:28px;justify-content:center;align-items:stretch}
+.offers .offer-wrap{width:auto;flex:1 1 340px;max-width:520px}
+.offers .offer{height:100%}
+.offer.prem{border-color:var(--gold);box-shadow:0 30px 70px rgba(59,42,51,.4)}
+.offer.prem::before{background:conic-gradient(from 0deg,transparent,rgba(255,210,77,.95),transparent 40%);opacity:.9}
+.offer.prem::after{background:linear-gradient(170deg,#4a2f3d,#2b1d24)}
+.offer.prem h3{color:#fff}
+.offer.prem .pay{color:#e8d5dc}
+.offer.prem .price{color:var(--gold)}
+.offer.prem .ribbon{background:var(--gold);color:#3b2a33}
+.offer.prem .timer{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12)}
+.offer.prem .divider{background:linear-gradient(90deg,transparent,rgba(255,255,255,.25),transparent)}
+.offer.prem .benefits li{color:#fff}
+.offer.prem .benefits .ck{background:var(--gold)}
+.offer.prem .benefits .ck svg{stroke:#3b2a33}
+.offer.prem .cta{background:linear-gradient(135deg,#ffd24d,#f5a900);color:#3b2a33;box-shadow:0 10px 26px rgba(245,169,0,.45)}
+.diff{background:rgba(255,210,77,.15);border:1px dashed var(--gold);color:#fff;border-radius:12px;padding:10px 14px;font-size:14.5px;line-height:1.45;margin:0 0 18px}
+.diff b{color:var(--gold)}
+
+/* cronômetro */
+.timer{background:linear-gradient(135deg,#3b2a33,#5a3346);border-radius:16px;padding:14px 12px 16px;margin:0 0 22px;color:#fff}
+.timer small{display:block;font-size:12px;letter-spacing:.8px;text-transform:uppercase;opacity:.85;margin-bottom:8px;font-weight:600}
+.tcells{display:flex;justify-content:center;align-items:center;gap:8px}
+.tcell{background:rgba(255,255,255,.12);border-radius:10px;min-width:62px;padding:8px 6px}
+.tcell b{display:block;font-family:'Fredoka',sans-serif;font-size:30px;line-height:1;color:var(--gold);font-variant-numeric:tabular-nums}
+.tcell span{font-size:11px;opacity:.8;text-transform:uppercase}
+.tsep{font-size:26px;font-weight:700;color:var(--gold);animation:blink 1s steps(2) infinite}
+@keyframes blink{50%{opacity:.25}}
+
+.benefits{list-style:none;text-align:left;margin:0 0 24px}
+.benefits li{display:flex;align-items:flex-start;gap:12px;margin-bottom:12px;font-size:16px;line-height:1.5;font-weight:500}
+.benefits .ck{flex-shrink:0;width:22px;height:22px;border-radius:50%;background:var(--sky);display:flex;align-items:center;justify-content:center;margin-top:1px}
+.divider{height:1px;background:linear-gradient(90deg,transparent,var(--rose-soft),transparent);margin:0 0 20px}
+
+.cta{display:block;width:100%;padding:18px 24px;border:none;cursor:pointer;border-radius:14px;color:#fff;font-family:'Inter',sans-serif;font-size:18px;font-weight:800;letter-spacing:.4px;background:linear-gradient(135deg,#f0647d,#d14565);box-shadow:0 10px 26px rgba(209,69,101,.45);animation:pulse 2s ease-in-out infinite;position:relative;overflow:hidden;transition:filter .2s}
+.cta:hover{filter:brightness(1.08)}
+.cta::after{content:"";position:absolute;top:0;left:-120%;width:60%;height:100%;background:linear-gradient(120deg,transparent,rgba(255,255,255,.5),transparent);transform:skewX(-20deg);animation:shine 3s ease-in-out infinite}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.035)}}
+@keyframes shine{0%{left:-120%}60%,100%{left:160%}}
+
+.wa{display:flex;align-items:center;justify-content:center;gap:12px;background:#fff;padding:16px 24px;border-radius:14px;border:2px solid #25d366;max-width:520px;font-size:14px;font-weight:500;box-shadow:0 8px 24px rgba(37,211,102,.18)}
+.wa img{width:32px;height:32px;flex-shrink:0}
+
+/* garantia */
+.guar{background:linear-gradient(135deg,var(--sky-soft),#fff);border:1px solid #cfe9f1;border-radius:24px;padding:36px 28px;text-align:center;max-width:620px;width:100%;box-shadow:0 14px 36px rgba(124,196,216,.25)}
+.guar img{width:128px;height:128px;object-fit:contain;margin:0 auto 14px;animation:floatY 5s ease-in-out infinite}
+.guar h3{font-size:28px;margin-bottom:12px}
+.guar p{color:var(--muted);line-height:1.6;max-width:400px;margin:0 auto 18px}
+.guar ul{list-style:none;display:flex;gap:22px;justify-content:center;flex-wrap:wrap}
+.guar li{display:flex;gap:8px;align-items:center;font-size:14px;font-weight:500}
+
+/* FAQ */
+.faq{background:#fff;border-radius:24px;padding:32px 28px;max-width:760px;width:100%;box-shadow:0 14px 36px rgba(59,42,51,.08);border:1px solid #f3e4e8}
+.faq h3{font-size:28px;margin-bottom:18px}
+.q{border-bottom:1px solid #f3e4e8}
+.q:last-child{border-bottom:none}
+.q button{width:100%;padding:20px 0;background:none;border:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;text-align:left;font-family:'Inter',sans-serif;font-size:16px;font-weight:600;color:var(--ink)}
+.q button:hover{color:var(--rose-dark)}
+.q svg{flex-shrink:0;transition:transform .3s;stroke:var(--rose)}
+.q.open svg{transform:rotate(180deg)}
+.ans{max-height:0;overflow:hidden;transition:max-height .4s ease}
+.ans p{font-size:15px;color:var(--muted);line-height:1.65;padding:0 0 20px;white-space:pre-line}
+
+.foot{background:var(--ink);color:#d9c9d0;text-align:center;font-size:13px;padding:22px 16px}
+body{font:16px/1.5 Inter,Arial,sans-serif;background:#fff9f2;color:var(--ink);overflow-x:hidden}button{color:inherit;font:inherit;border:0;cursor:pointer;background:none}img{display:block;width:100%}h1,h2,h3,.main,.label{font-family:Fredoka,'Trebuchet MS',sans-serif;line-height:1.06}h1,h2{font-weight:600;letter-spacing:-.035em;text-align:center;text-wrap:balance}h1{font-size:clamp(38px,5vw,68px)}h2,.bonus h2{font-size:clamp(32px,4vw,48px);margin:auto auto 22px}h3{font-size:25px}em,.bonus h2 span{font-style:normal;color:#b63555}.dark{background:radial-gradient(ellipse at 50% 60%,#714458,transparent 70%),#422937;color:#fff7eb}.dark em{color:#ffce86}.topbar{position:relative;background:#321e2a;font-size:13px;box-shadow:none}
+section,header{padding:clamp(46px,6vw,82px) 5%;text-align:center}section>*{max-width:1000px;margin-inline:auto}.hero{padding-block:34px 38px}.label{text-transform:uppercase;font:700 11px/1.4 Inter,Arial;letter-spacing:.17em;color:#ffd6cf;margin-bottom:14px}.line{font-size:clamp(16px,2vw,21px);margin:10px auto 24px}.photo{position:relative;width:min(96%,495px);margin:auto}.photo button,.pair button{background:#fffaf3;padding:7px;border-radius:18px;transform:rotate(-1.4deg);box-shadow:0 14px 34px #190a1444}.photo img,.pair img{border-radius:13px}.star{position:absolute;width:13%;right:-14%;top:6%;transform:rotate(15deg)}.star:first-child{left:-16%;top:65%;transform:rotate(-25deg) scale(.8)}.hero .intro,.dark>p{max-width:500px;margin:22px auto 0;text-wrap:balance;font-size:17px;color:#fce6e2}
+.main,.cta{position:relative;display:flex;align-items:center;justify-content:center;gap:22px;width:min(100%,400px);margin:24px auto 0;border-radius:50px;background:linear-gradient(#d94d6a,#b63153);box-shadow:0 8px 22px #bc304633,inset 0 1px #ffffff50;color:white;font-size:19px;padding:18px 20px;font-weight:600;transition:transform .2s;animation:none}.main:hover,.zoom:hover{transform:translateY(-3px)}.main span{font:24px/20px Arial}.dark small{display:block;margin-top:14px;color:#f2d9d8;font-size:13px}
+.strip{overflow:hidden;background:#f8e3da;padding:16px 0}.tape,.tape>div{display:flex;width:max-content}.tape{animation:slide 50s linear infinite}.tape img{width:clamp(120px,16vw,208px);aspect-ratio:1.18;object-fit:cover;object-position:center 20%;margin-right:14px;border-radius:14px}.strip:hover .tape{animation-play-state:paused}@keyframes slide{to{transform:translateX(-50%)}}
+.zoom{display:block;width:100%;cursor:zoom-in;transition:transform .25s}.zoom img{border-radius:16px}.inside>div:first-child{max-width:570px;margin-bottom:54px}.rlist,.bbody{text-align:left}.bonus{gap:14px}.bonus h2{max-width:650px;margin-bottom:0}.bonus .sub{margin-bottom:14px}.gallery,.reviews{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:32px;align-items:start}.gallery img{height:clamp(300px,32vw,420px);object-fit:cover;object-position:top}.gallery button:nth-child(even){margin-top:22px}.reviews{grid-template-columns:repeat(3,1fr)}.pink{background:#faeae5}.offers{max-width:890px;margin-top:36px}.offer:before,.offer:after,.cta:after{display:none}.offer{display:flex;flex-direction:column;border:1px solid #ebd6cf;box-shadow:0 12px 32px #643c4717}.offer.prem{background:#472c3b;box-shadow:0 12px 32px #643c4733}.offer-body{display:flex;flex:1;flex-direction:column}.offer-img{aspect-ratio:1;object-fit:contain;background:#f7ece0}.offer-body .cta{margin-top:auto;font-size:16px}.wa{max-width:590px;margin:30px auto 0}.guar,.faq{margin:0 auto 26px}.faq{text-align:left;margin-bottom:0}.q button{text-align:left;gap:15px}.pair{display:flex;justify-content:center;margin:0 auto 32px}.pair button{width:min(42%,175px);transform:rotate(-6deg)}.pair button+button{transform:rotate(6deg)}.pair img{aspect-ratio:.88;object-fit:cover}footer{text-align:center;background:#321e2a;color:#fff0e6;padding:20px;font-size:13px}
+dialog{position:fixed;margin:auto;border:0;border-radius:22px;background:#fffaf6;color:var(--ink);max-width:100%;max-height:96dvh}body:has(dialog[open]){overflow:hidden}dialog::backdrop{background:#1c0d19bd}#view{width:min(96vw,920px);overscroll-behavior:contain}#view .close{position:sticky;top:8px;float:right;margin:0 8px -44px 0;background:white;border-radius:50%;box-shadow:0 2px 10px #0003}#sheet{width:min(100%,540px);margin:auto auto 0;border-radius:22px 22px 0 0;padding-bottom:env(safe-area-inset-bottom)}#sheet[open]{animation:up .28s ease-out}@keyframes up{from{transform:translateY(100%)}}
+.bar{display:flex;align-items:center;justify-content:space-between;padding:12px}.bar h3{font-size:22px}.bar button,.close{font:30px/42px Arial;width:42px}
+@media(max-width:720px){.star{width:8%;right:-7%;top:-8%;z-index:1}.star:first-child{left:-7%;top:88%}.hero{overflow:hidden}.label{font-size:10px;letter-spacing:.11em}.hero .intro{font-size:16px}.gallery{grid-template-columns:1fr 1fr;gap:10px}.gallery img{height:65vw}.reviews{display:flex;overflow:auto;scroll-snap-type:x mandatory;padding-bottom:12px}.reviews button{flex:0 0 83%;scroll-snap-align:center}.topbar{font-size:12px}.faq,.offer-body{padding-inline:18px}.stat span{font-size:12px}.wa{font-size:14px}.offers .offer-wrap{min-width:0}.price{font-size:42px}.main{font-size:18px}.guar{padding:24px 14px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+.steps{background:#f9e8de}.steps>div{display:grid;grid-template-columns:2fr 3fr;gap:6%;align-items:center;max-width:810px}.steps ol{list-style:none;counter-reset:passo;text-align:left}.steps li{counter-increment:passo;position:relative;padding-left:52px;margin-top:20px;font-size:15px}.steps li:before{content:counter(passo);position:absolute;left:0;border-radius:50%;background:#482d3b;color:#ffdc9e;width:38px;line-height:38px;text-align:center;font-weight:700}.steps b{display:block;font-size:18px}.steps h2{text-align:left}.steps img{max-width:320px;margin:auto}.hero .label{line-height:1.55}.gallery button:nth-child(4) img{object-position:center}.offers .offer-img{aspect-ratio:1196/1315}.offer.prem .offer-img{background:#472c3b;object-position:top}.offer.prem .offer-body{padding-top:0}
+@media(max-width:680px){.steps>div{display:flex;flex-direction:column-reverse;gap:28px}.steps h2{text-align:center}.steps img{max-width:240px}}
+.main{text-decoration:none}#pacotes{padding-top:28px}#pacotes .offers{margin-top:22px}.bar h3{margin:auto} .bar:before{content:"";width:42px}#sheet{background:white;max-width:600px}.bar{position:sticky;top:0;background:white;z-index:5}#notice{padding:30px;text-align:center}.badge{color:#704225;background:#fff1d9;padding:8px;text-align:center;font-weight:600}#checkout{width:100%}
+.floating-offer {
+ position: fixed;
+ inset-inline-start: 50%;
+ bottom: max(14px, env(safe-area-inset-bottom));
+ z-index: 40;
+ transform: translateX(-50%);
+ display: flex;
+ align-items: center;
+ gap: clamp(8px, 4vw, 20px);
+ width: max-content;
+ max-width: calc(100% - 24px);
+ padding: 7px 7px 7px 16px;
+ border: 1px solid #f5d6de;
+ border-radius: 999px;
+ background: white;
+ color: #3b2a33;
+ text-decoration: none;
+ box-shadow: 0 8px 24px #41273138;
+}
+.floating-offer[hidden] { display: none; }
+.floating-offer-price { white-space: nowrap; font-size: 12px; line-height: 1.25; }
+.floating-offer-price strong { display: block; font-size: 18px; }
+.floating-offer-label {
+ padding: 12px clamp(10px, 4vw, 22px);
+ border-radius: 999px;
+ background: #bd365a;
+ color: white;
+ font-weight: 700;
+ font-size: clamp(12px, 3.8vw, 15px);
+ text-align: center;
+}
+.floating-offer:hover .floating-offer-label { background: #a72b4c; }
+body:has(.floating-offer:not([hidden])) footer { padding-bottom: calc(76px + env(safe-area-inset-bottom)); }
+</style></head><body>
+<div class="topbar">⚡ Desconto só <b>HOJE</b> nessa página <b id="urgency-date">28/12/2026</b></div>
+<main>
+<header class="dark hero"><div class="copy"><div class="label">Do primeiro ultrassom aos primeiros passos</div>
+<h1>20 Modelos de <em>Álbuns do Bebê</em></h1>
+<p class="line">Para escolher o seu favorito, todos prontos.</p></div>
+<div class="photo"><svg class="star" viewBox="0 0 90 100" aria-hidden="true"><path fill="#ffcf82" d="M31 2 Q32 39 58 44 Q34 47 30 91 Q26 49 2 45 Q28 38 31 2M72 46 Q74 65 87 66 Q74 69 72 87 Q70 69 57 66 Q70 64 72 46"/></svg><button class="zoom" aria-label="Ampliar imagem"><img fetchpriority="high"  src="images/1787178422_895d83273f01.jpg" alt="Álbuns do bebê prontos para preencher"></button><svg class="star" viewBox="0 0 90 100" aria-hidden="true"><path fill="#ffcf82" d="M31 2 Q32 39 58 44 Q34 47 30 91 Q26 49 2 45 Q28 38 31 2M72 46 Q74 65 87 66 Q74 69 72 87 Q70 69 57 66 Q70 64 72 46"/></svg></div>
+<p class="intro">Preencha, cole as fotos e crie uma lembrança única dessa fase que passa tão rápido.</p>
+<a class="main" href="#pacotes">COMPRAR AGORA <span>→</span></a><small>A partir de R$ 10,00 &nbsp; · &nbsp; Garantia de 7 dias</small></header>
+<div class="strip" aria-hidden="true"><div class="tape"><div><img loading="lazy"  src="images/1787424227_f6925b70c292.jpg" alt="Temas dos 20 álbuns do bebê"><img loading="lazy"  src="images/1787179024_37c60c1d3ff2.jpg" alt="Como fica o álbum finalizado"><img loading="lazy"  src="images/1787179051_23fcc6b8be83.jpg" alt="Páginas do álbum 1"><img loading="lazy"  src="images/1787179064_cb8823ebe289.jpg" alt="Páginas do álbum 2"><img loading="lazy"  src="images/1791659255_113ac7ef15cd.jpg" alt="Pacote Premium com 20 álbuns do bebê e 4 bônus exclusivos"><img loading="lazy"  src="images/1787178422_895d83273f01.jpg" alt="Álbuns do bebê prontos para preencher"></div><div><img loading="lazy"  src="images/1787424227_f6925b70c292.jpg" alt="Temas dos 20 álbuns do bebê"><img loading="lazy"  src="images/1787179024_37c60c1d3ff2.jpg" alt="Como fica o álbum finalizado"><img loading="lazy"  src="images/1787179051_23fcc6b8be83.jpg" alt="Páginas do álbum 1"><img loading="lazy"  src="images/1787179064_cb8823ebe289.jpg" alt="Páginas do álbum 2"><img loading="lazy"  src="images/1791659255_113ac7ef15cd.jpg" alt="Pacote Premium com 20 álbuns do bebê e 4 bônus exclusivos"><img loading="lazy"  src="images/1787178422_895d83273f01.jpg" alt="Álbuns do bebê prontos para preencher"></div></div></div>
+<section class="inside"><div><h2>20 álbuns com <em>esses temas</em></h2><button class="zoom" aria-label="Ampliar imagem"><img loading="lazy"  src="images/1787424227_f6925b70c292.jpg" alt="Temas dos 20 álbuns do bebê"></button></div><div class="recv reveal">
+        <h2 class="h2">O que você vai receber</h2>
+        <p class="sub">Tudo pronto para você preencher, colar as fotos e guardar cada fase do seu bebê.</p>
+        <div class="stats">
+          <div class="stat"><b>20</b><span>modelos de álbuns</span></div>
+          <div class="stat"><b>60</b><span>páginas em cada álbum</span></div>
+          <div class="stat"><b>1.200</b><span>páginas no total</span></div>
+        </div>
+        <div class="rlist">
+          <div class="ritem"><div class="ico">📚</div><div><h4>20 álbuns com temas diferentes</h4><p>Escolha o seu favorito ou use vários, cada um com um visual próprio.</p></div></div>
+          <div class="ritem"><div class="ico">📄</div><div><h4>60 páginas em cada álbum</h4><p>Espaço de sobra para registrar a gestação, o nascimento e os primeiros passos.</p></div></div>
+          <div class="ritem"><div class="ico">🖨️</div><div><h4>Arquivos prontos para impressão</h4><p>É só imprimir, preencher e colar as fotos.</p></div></div>
+          <div class="ritem"><div class="ico">⚡</div><div><h4>Acesso imediato</h4><p>Receba tudo direto no seu WhatsApp logo após a compra.</p></div></div>
+          <div class="ritem"><div class="ico">🛡️</div><div><h4>Garantia de 7 dias</h4><p>Se não ficar satisfeito, devolvemos 100% do seu dinheiro.</p></div></div>
+          <div class="ritem"><div class="ico">💝</div><div><h4>Lembrança para a vida toda</h4><p>Uma recordação única, feita por você, dessa fase que passa tão rápido.</p></div></div>
+        </div>
+      </div><a class="main" href="#pacotes">COMPRAR AGORA <span>→</span></a></section>
+<section class="steps"><div><button class="zoom" aria-label="Ampliar imagem"><img loading="lazy"  src="images/1787888731_447ab606fec0.jpg" alt="Prévia do álbum"></button><article><h2>Como <em>funciona</em></h2><ol><li><b>Receba os 20 álbuns</b>Após a compra, você recebe o acesso pelo WhatsApp.</li><li><b>Escolha o seu favorito</b>Imprima as páginas do tema que mais combina com o seu bebê.</li><li><b>Preencha e cole as fotos</b>Registre as primeiras vezes e guarde cada lembrança.</li></ol></article></div></section>
+<section class="dark"><h2>Como vai ficar <em>o álbum</em></h2><p>Toque nas imagens para ver cada página de perto.</p><div class="gallery"><button class="zoom" aria-label="Ampliar imagem"><img loading="lazy"  src="images/1787179024_37c60c1d3ff2.jpg" alt="Como fica o álbum finalizado"></button><button class="zoom" aria-label="Ampliar imagem"><img loading="lazy"  src="images/1787179051_23fcc6b8be83.jpg" alt="Páginas do álbum 1"></button><button class="zoom" aria-label="Ampliar imagem"><img loading="lazy"  src="images/1787179064_cb8823ebe289.jpg" alt="Páginas do álbum 2"></button><button class="zoom" aria-label="Ampliar imagem"><img loading="lazy"  src="images/1787424227_f6925b70c292.jpg" alt="Temas dos 20 álbuns do bebê"></button></div></section>
+<section><div class="bonus reveal">
+        <h2>No <span>Pacote Premium</span> você ainda leva 4 bônus exclusivos</h2>
+        <p class="sub">Para deixar o álbum ainda mais especial, quem escolhe o Pacote Premium recebe de presente:</p>
+        <div class="bgrid">
+
+          <div class="bcard">
+            <span class="btag">BÔNUS 1</span><span class="bfree">NO PREMIUM</span>
+            <div class="bmock">
+              <svg viewBox="0 0 300 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mockup dos cartões de mesversário">
+                <ellipse cx="150" cy="176" rx="110" ry="7" fill="#3b2a33" opacity=".1"></ellipse>
+                <g transform="rotate(-10 80 100)"><rect x="30" y="28" width="100" height="134" rx="14" fill="#fff" stroke="#f4c9d3" stroke-width="3"></rect><rect x="30" y="28" width="100" height="30" rx="14" fill="#e8607a"></rect><rect x="30" y="46" width="100" height="12" fill="#e8607a"></rect>
+                  <text x="80" y="49" font-family="Fredoka,Arial,sans-serif" font-weight="700" font-size="13" text-anchor="middle" fill="#fff">MESVERSÁRIO</text>
+                  <text x="80" y="120" font-family="Fredoka,Arial,sans-serif" font-weight="700" font-size="56" text-anchor="middle" fill="#e8607a">1</text>
+                  <text x="80" y="146" font-family="Fredoka,Arial,sans-serif" font-weight="600" font-size="14" text-anchor="middle" fill="#6e5b64">MÊS</text></g>
+                <g transform="rotate(10 220 100)"><rect x="170" y="28" width="100" height="134" rx="14" fill="#fff" stroke="#b9e0ea" stroke-width="3"></rect><rect x="170" y="28" width="100" height="30" rx="14" fill="#7cc4d8"></rect><rect x="170" y="46" width="100" height="12" fill="#7cc4d8"></rect>
+                  <text x="220" y="49" font-family="Fredoka,Arial,sans-serif" font-weight="700" font-size="13" text-anchor="middle" fill="#fff">MESVERSÁRIO</text>
+                  <text x="220" y="120" font-family="Fredoka,Arial,sans-serif" font-weight="700" font-size="56" text-anchor="middle" fill="#3aa5c0">3</text>
+                  <text x="220" y="146" font-family="Fredoka,Arial,sans-serif" font-weight="600" font-size="14" text-anchor="middle" fill="#6e5b64">MESES</text></g>
+                <g><rect x="100" y="14" width="100" height="146" rx="14" fill="#fff" stroke="#ffe08a" stroke-width="3"></rect><rect x="100" y="14" width="100" height="32" rx="14" fill="#ffd24d"></rect><rect x="100" y="34" width="100" height="12" fill="#ffd24d"></rect>
+                  <text x="150" y="36" font-family="Fredoka,Arial,sans-serif" font-weight="700" font-size="13" text-anchor="middle" fill="#3b2a33">MESVERSÁRIO</text>
+                  <text x="150" y="108" font-family="Fredoka,Arial,sans-serif" font-weight="700" font-size="60" text-anchor="middle" fill="#d9a400">2</text>
+                  <text x="150" y="136" font-family="Fredoka,Arial,sans-serif" font-weight="600" font-size="14" text-anchor="middle" fill="#6e5b64">MESES</text>
+                  <path d="M150 146 l2.6 5.4 5.9 .9 -4.3 4.1 1 5.9 -5.2 -2.8 -5.2 2.8 1 -5.9 -4.3 -4.1 5.9 -.9z" fill="#ffd24d" transform="translate(0 -2)"></path></g>
+              </svg>
+            </div>
+            <div class="bbody">
+              <h3>Cartões de Mesversário (1 a 12 meses)</h3>
+              <p>Cartões para fotografar o bebê todo mês e acompanhar o crescimento durante o primeiro ano.</p>
+            </div>
+          </div>
+
+          <div class="bcard">
+            <span class="btag">BÔNUS 2</span><span class="bfree">NO PREMIUM</span>
+            <div class="bmock">
+              <svg viewBox="0 0 300 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mockup do checklist das primeiras vezes">
+                <rect x="40" y="12" width="220" height="170" rx="16" fill="#fff" stroke="#f4c9d3" stroke-width="2"></rect>
+                <path d="M40 28 a16 16 0 0 1 16 -16 h188 a16 16 0 0 1 16 16 v20 h-220z" fill="#e8607a"></path>
+                <text x="150" y="38" font-family="Fredoka,Arial,sans-serif" font-weight="700" font-size="15" text-anchor="middle" fill="#fff">PRIMEIRAS VEZES</text>
+                <g font-family="Fredoka,Arial,sans-serif" font-weight="600" font-size="14" fill="#3b2a33">
+                  <circle cx="64" cy="70" r="10" fill="#7cc4d8"></circle><path d="M59 70 l4 4 l7 -8" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path><text x="84" y="75">Primeiro sorriso</text>
+                  <circle cx="64" cy="102" r="10" fill="#7cc4d8"></circle><path d="M59 102 l4 4 l7 -8" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path><text x="84" y="107">Primeiro banho</text>
+                  <circle cx="64" cy="134" r="10" fill="#7cc4d8"></circle><path d="M59 134 l4 4 l7 -8" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path><text x="84" y="139">Primeira papinha</text>
+                  <circle cx="64" cy="166" r="10" fill="none" stroke="#e8607a" stroke-width="3" stroke-dasharray="4 3"></circle><text x="84" y="171">Primeiros passos</text>
+                </g>
+              </svg>
+            </div>
+            <div class="bbody">
+              <h3>Checklist das Primeiras Vezes</h3>
+              <p>Uma lista para marcar cada primeira vez do bebê, como sorriso, banho, papinha e passos, sem esquecer nada.</p>
+            </div>
+          </div>
+
+          <div class="bcard">
+            <span class="btag">BÔNUS 3</span><span class="bfree">NO PREMIUM</span>
+            <div class="bmock">
+              <svg viewBox="0 0 300 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mockup da carta para o bebê ler no futuro">
+                <ellipse cx="150" cy="178" rx="100" ry="6" fill="#3b2a33" opacity=".1"></ellipse>
+                <rect x="62" y="16" width="176" height="120" rx="8" fill="#fff" stroke="#f4c9d3" stroke-width="2"></rect>
+                <g stroke="#f4c9d3" stroke-width="3" stroke-linecap="round"><line x1="82" y1="40" x2="170" y2="40"></line><line x1="82" y1="58" x2="218" y2="58"></line><line x1="82" y1="76" x2="200" y2="76"></line></g>
+                <text x="82" y="32" font-family="Fredoka,Arial,sans-serif" font-weight="600" font-size="11" fill="#e8607a">Querido(a) bebê,</text>
+                <rect x="40" y="70" width="220" height="104" rx="12" fill="#ffd7df"></rect>
+                <path d="M40 80 L150 140 L260 80" fill="none" stroke="#e8607a" stroke-width="3" stroke-linejoin="round"></path>
+                <path d="M40 174 L120 120 M260 174 L180 120" fill="none" stroke="#f2b3c1" stroke-width="3"></path>
+                <circle cx="150" cy="128" r="17" fill="#e8607a"></circle>
+                <path d="M150 137 c-9 -6 -11 -11 -8 -15 c3 -4 7 -2 8 1 c1 -3 5 -5 8 -1 c3 4 1 9 -8 15z" fill="#fff"></path>
+              </svg>
+            </div>
+            <div class="bbody">
+              <h3>Cartas para o Bebê Ler no Futuro</h3>
+              <p>Folhas de carta com espaço para você escrever, hoje, o que quer que o seu filho leia quando crescer.</p>
+            </div>
+          </div>
+
+          <div class="bcard">
+            <span class="btag">BÔNUS 4</span><span class="bfree">NO PREMIUM</span>
+            <div class="bmock">
+              <svg viewBox="0 0 300 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mockup das molduras para fotos">
+                <g transform="rotate(-6 100 100)">
+                  <rect x="30" y="22" width="120" height="146" rx="12" fill="#fff" stroke="#e8607a" stroke-width="4"></rect>
+                  <rect x="44" y="36" width="92" height="118" rx="6" fill="#bfe3ee"></rect>
+                  <circle cx="90" cy="86" r="20" fill="#f6d2b6"></circle><path d="M52 154 c4 -28 24 -38 38 -38 s34 10 38 38z" fill="#ffd7df"></path>
+                  <circle cx="82" cy="84" r="2.5" fill="#3b2a33"></circle><circle cx="98" cy="84" r="2.5" fill="#3b2a33"></circle><path d="M84 94 q6 5 12 0" fill="none" stroke="#3b2a33" stroke-width="2" stroke-linecap="round"></path>
+                  <path d="M30 40 l10 -6 l6 10" fill="none" stroke="#ffd24d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path>
+                </g>
+                <g transform="rotate(7 220 100)">
+                  <rect x="170" y="44" width="100" height="100" rx="50" fill="#fff" stroke="#7cc4d8" stroke-width="4"></rect>
+                  <circle cx="220" cy="94" r="40" fill="#ffe6ec"></circle>
+                  <circle cx="220" cy="84" r="14" fill="#f6d2b6"></circle><path d="M190 126 c4 -20 18 -28 30 -28 s26 8 30 28 a40 40 0 0 1 -60 0z" fill="#f4c9d3"></path>
+                </g>
+                <path d="M150 30 l3 6.2 6.8 1 -4.9 4.8 1.2 6.8 -6.1 -3.2 -6.1 3.2 1.2 -6.8 -4.9 -4.8 6.8 -1z" fill="#ffd24d"></path>
+                <path d="M262 28 c-6 -5 -9 -9 -6 -13 c2 -3 5 -2 6 1 c1 -3 4 -4 6 -1 c3 4 0 8 -6 13z" fill="#e8607a"></path>
+                <path d="M30 176 c-6 -5 -9 -9 -6 -13 c2 -3 5 -2 6 1 c1 -3 4 -4 6 -1 c3 4 0 8 -6 13z" fill="#7cc4d8"></path>
+              </svg>
+            </div>
+            <div class="bbody">
+              <h3>Molduras e Detalhes para as Fotos</h3>
+              <p>Molduras, estrelinhas e corações para decorar as páginas e deixar cada foto ainda mais bonita.</p>
+            </div>
+          </div>
+
+        </div>
+      </div><a class="main" href="#pacotes">Quero o Premium <span>→</span></a></section>
+<section class="pink"><h2>Algumas pessoas que <em>já usam</em> disseram</h2><div class="reviews"><button class="zoom" aria-label="Ampliar imagem"><img loading="lazy" src="images/1787180177_2f41b7d9aca8.jpg" alt="Depoimento 1"></button><button class="zoom" aria-label="Ampliar imagem"><img loading="lazy" src="images/1787180181_a908cc5c4fa6.jpg" alt="Depoimento 2"></button><button class="zoom" aria-label="Ampliar imagem"><img loading="lazy" src="images/1787180188_51895fa5a940.jpg" alt="Depoimento 3"></button></div></section>
+<section id="pacotes"><h2>Escolha <em>seu pacote</em></h2><div class="offers reveal">
+      <div class="offer-wrap">
+        <div class="offer">
+          <div class="ribbon">OFERTA</div>
+          <img class="offer-img" src="images/1787424227_f6925b70c292.jpg" alt="Pacote com 20 álbuns do bebê">
+          <div class="offer-body">
+            <h3>PACOTE BÁSICO</h3>
+            <p class="pay">Pagamento único</p>
+            <p class="old">De R$19,90</p>
+            <div class="price">R$ 10,00</div>
+
+            <div class="timer">
+              <small>⏳ A oferta termina em</small>
+              <div class="tcells">
+                <div class="tcell"><b class="t-h">23</b><span>horas</span></div>
+                <div class="tsep">:</div>
+                <div class="tcell"><b class="t-m">07</b><span>min</span></div>
+                <div class="tsep">:</div>
+                <div class="tcell"><b class="t-s">33</b><span>seg</span></div>
+              </div>
+            </div>
+
+            <div class="divider"></div>
+            <ul class="benefits">
+              <li><span class="ck"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></span>20 Álbuns do Bebê, com temas diferentes</li>
+              <li><span class="ck"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></span>60 páginas em cada álbum (1.200 no total)</li>
+              <li><span class="ck"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></span>Acesso Imediato</li>
+              <li><span class="ck"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></span>Pronto para Impressão</li>
+            </ul>
+            <button type="button" class="cta" id="buy">COMPRAR AGORA</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="offer-wrap">
+        <div class="offer prem">
+          <div class="ribbon">MAIS COMPLETO</div>
+          <img class="offer-img" src="images/1791659255_113ac7ef15cd.jpg" alt="Pacote Premium com 20 álbuns do bebê e 4 bônus exclusivos">
+          <div class="offer-body">
+            <h3>PACOTE PREMIUM</h3>
+            <p class="pay">Pagamento único</p>
+            <div class="price">R$ 16,90</div>
+
+            <div class="diff">Apenas <b>R$ 6,90 a mais</b> que o Pacote Básico e você leva <b>4 bônus exclusivos</b> de presente!</div>
+
+            <div class="timer">
+              <small>⏳ A oferta termina em</small>
+              <div class="tcells">
+                <div class="tcell"><b class="t-h">23</b><span>horas</span></div>
+                <div class="tsep">:</div>
+                <div class="tcell"><b class="t-m">07</b><span>min</span></div>
+                <div class="tsep">:</div>
+                <div class="tcell"><b class="t-s">33</b><span>seg</span></div>
+              </div>
+            </div>
+
+            <div class="divider"></div>
+            <ul class="benefits">
+              <li><span class="ck"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></span><span><b style="color:#ffd24d">Tudo do Pacote Básico:</b> 20 Álbuns do Bebê</span></li>
+              <li><span class="ck"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></span><span><b style="color:#ffd24d">BÔNUS 1:</b> Cartões de Mesversário (1 a 12 meses)</span></li>
+              <li><span class="ck"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></span><span><b style="color:#ffd24d">BÔNUS 2:</b> Checklist das Primeiras Vezes</span></li>
+              <li><span class="ck"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></span><span><b style="color:#ffd24d">BÔNUS 3:</b> Cartas para o Bebê Ler no Futuro</span></li>
+              <li><span class="ck"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></span><span><b style="color:#ffd24d">BÔNUS 4:</b> Molduras e Detalhes para as Fotos</span></li>
+              <li><span class="ck"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></span>Acesso Imediato e Pronto para Impressão</li>
+            </ul>
+            <button type="button" class="cta" id="buy2">QUERO O PREMIUM</button>
+          </div>
+        </div>
+      </div>
+      </div><div class="wa reveal">
+        <strong>Após a compra, você recebe seu acesso imediatamente</strong>
+      </div></section>
+<section class="pink"><div class="guar reveal">
+        <img src="images/1787182228_2a5b7553573c.png" alt="Garantia">
+        <h3>Garantia de Satisfação</h3>
+        <p>Se você não ficar satisfeito, devolvemos seu dinheiro.</p>
+        <ul>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#3aa5c0" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>Sem burocracia</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#3aa5c0" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>Reembolso total</li>
+        </ul>
+      </div><div class="faq reveal">
+        <h3>Perguntas Frequentes</h3>
+        <div class="q"><button><span>O que eu vou receber?</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div class="ans"><p>Os 20 modelos de álbuns do bebê, com diversos temas e 60 páginas cada um deles. No Pacote Premium você ainda leva 4 bônus extras.</p></div></div>
+        <div class="q"><button><span>Preciso de impressora?</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div class="ans"><p>Sim, recomendamos imprimir o material para melhor aproveitamento das atividades.</p></div></div>
+        <div class="q"><button><span>Qual a diferença entre o Pacote Básico e o Premium?</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div class="ans"><p>O Pacote Básico (R$ 10,00) traz os 20 álbuns do bebê. O Pacote Premium (R$ 16,90) traz tudo isso e mais 4 bônus: cartões de mesversário, checklist das primeiras vezes, cartas para o bebê ler no futuro e molduras para decorar as fotos.</p></div></div>
+        <div class="q"><button><span>Quais formas de pagamento são aceitas?</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div class="ans"><p>Aceitamos PIX e cartão de crédito.</p></div></div>
+        <div class="q"><button><span>Tem garantia?</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div class="ans"><p>Sim! Oferecemos garantia de 7 dias. Se não ficar satisfeito, devolvemos 100% do seu dinheiro.</p></div></div>
+      </div></section>
+<section class="dark final"><div class="pair"><button class="zoom" aria-label="Ampliar imagem"><img loading="lazy"  src="images/1787178422_895d83273f01.jpg" alt="Álbuns do bebê prontos para preencher"></button><button class="zoom" aria-label="Ampliar imagem"><img loading="lazy"  src="images/1791659255_113ac7ef15cd.jpg" alt="Pacote Premium com 20 álbuns do bebê e 4 bônus exclusivos"></button></div><h2>Uma lembrança <em>para a vida toda</em></h2><p>Do primeiro ultrassom aos primeiros passos, guarde cada fase do seu bebê.</p><a class="main" href="#pacotes">COMPRAR AGORA <span>→</span></a><small>Pagamento único &nbsp; · &nbsp; PIX ou cartão de crédito</small></section>
+</main><footer>Álbuns do Bebê &nbsp; ♡ &nbsp; 20 modelos para imprimir</footer>
+<a href="#pacotes" class="floating-offer" hidden>
+ <span class="floating-offer-price">A partir de<strong>R$ 10,00</strong></span>
+ <span class="floating-offer-label">COMPRAR AGORA</span>
+</a>
+<dialog id="view" aria-label="Imagem ampliada"><button class="close" aria-label="Fechar">×</button><img alt=""></dialog>
+<dialog id="sheet" aria-labelledby="heading"><div class="bar"><h3 id="heading">Escolha seu pacote</h3><button class="close" aria-label="Fechar">×</button></div>
+<div class="badge">Pagamento seguro com Stripe</div><div role="status" id="notice"></div><div id="checkout"></div></dialog>
+<script type="module" src="/src/main.ts"></script></body></html>
